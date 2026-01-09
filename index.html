@@ -1,0 +1,201 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome To My World</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background-image: url("images/homepage_wallpaper22.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+   
+    header {
+      background: linear-gradient(90deg, #b30000, #ff0000);
+      padding: 15px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 18px;
+      color: white;
+    }
+
+    .logo img {
+      height: 40px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      position: relative;
+    }
+
+    nav a.active::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 3px;
+      background: gold;
+      left: 0;
+      bottom: -6px;
+    }
+
+   
+    .hero {
+      min-height: calc(100vh - 70px);
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+                  url("images/stadium.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 700px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      opacity: 0.9;
+      margin-bottom: 40px;
+    }
+
+    
+    .menu-box {
+      background: rgba(0,0,0,0.6);
+      padding: 30px;
+      border-radius: 15px;
+      backdrop-filter: blur(6px);
+    }
+
+    .menu-btn {
+      background: linear-gradient(90deg, #b30000, #ff0000);
+      color: #fff;
+      padding: 18px 25px;
+      margin: 15px 0;
+      border-radius: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.3s ease;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    }
+
+    .menu-btn:hover {
+      transform: translateX(5px);
+      background: linear-gradient(90deg, #ff0000, #ff4d4d);
+    }
+
+    .arrow {
+      color: gold;
+      font-size: 20px;
+    }
+
+   
+    footer {
+      background: #111;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    footer a {
+      color: #ccc;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      color: gold;
+    }
+
+  
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="images/logoo muuuuu.png" alt="Logo" height="20" width="100">
+    MY WORLD
+  </div>
+
+  <nav>
+    <a href="#" class="active">WELCOME</a>
+    <a href="biodata.html">BIODATA</a>
+    <a href="Hobby.html">HOBBY</a>
+    <a href="dream_car5c.html">DREAM CAR</a>
+    <a href="gallery.html">GALLERY</a>
+    <a href="ambition.html">FUTURE CAREER</a>
+    <a href="contact.html">CONTACT</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>WELCOME TO MY WORLD</h1>
+    <p>Memories, Dreams, and Passions.</p>
+
+    <div class="menu-box">
+      <a href="biodata.html" class="menu-btn">BIODATA <span class="arrow">›</span></a>
+      <a href="Hobby.html" class="menu-btn">HOBBIES <span class="arrow">›</span></a>
+      <a href="dream_car5c.html" class="menu-btn">DREAM CAR <span class="arrow">›</span></a>
+      <a href="gallery.html" class="menu-btn">GALLERY <span class="arrow">›</span></a>
+      <a href="ambition.html" class="menu-btn">FUTURE CAREER <span class="arrow">›</span></a>
+      <a href="contact.html" class="menu-btn">CONTACT <span class="arrow">›</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a href="biodata.html">BIODATA</a>
+  <a href="Hobby.html">HOBBY</a>
+  <a href="dream_car5c.html">DREAM CAR</a>
+  <a href="gallery.html">GALLERY</a>
+  <a href="ambition.html">FUTURE CAREER</a>
+  <a href="contact.html">CONTACT</a>
+</footer>
+
+</body>
+</html>
